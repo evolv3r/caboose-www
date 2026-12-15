@@ -379,6 +379,23 @@ p:last-child { margin-bottom: 0; }
   color: var(--white);
 }
 
+.cards.recurring-events {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.recurring-events .card {
+  padding: clamp(0.25rem, 2vw, 1.5rem);
+}
+
+.recurring-event-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+}
+
 /* ===== BEER MENU ===== */
 .beer-section { margin-bottom: 3rem; }
 .beer-section__title {
