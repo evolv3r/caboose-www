@@ -5,7 +5,7 @@
 This repository is a static website for `caboose-www` deployed on Cloudflare via github.
 
 ### Source layout
-- Root-level HTML pages: `index.html`, `about.html`, `awards.html`, `brewery.html`, `coffee.html`, `fairfax.html`, `food.html`, `happenings.html`, `privacy-policy.html`, `private-events.html`, `vienna.html`
+- Root-level HTML pages: `index.html`, `about.html`, `awards.html`, `brewery.html`, `coffee.html`, `fairfax.html`, `food.html`, `calendar.html`, `privacy-policy.html`, `private-events.html`, `vienna.html`
 - Styles: `css/styles.css`
 - Scripts: `js/main.js`
 - Images and media: `img/`
